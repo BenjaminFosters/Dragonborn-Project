@@ -5,3 +5,4 @@ Welcome to Journals. Apparently Leon keeps everything in here.
 
 # 2026
 
+- [December 28](Journal_2026-12-26.md)
