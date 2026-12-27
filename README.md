@@ -2,6 +2,7 @@
 
 > [!NOTE]
 > This is a Fictional Project, intended to learn System Administration.
+> 
 > Why worldbuilding? It's because to build an organization structure, which can help if I wanted something like Identity Provider and Access Control, which in theory, have a legit use in Orgs Network.
 
 ---
