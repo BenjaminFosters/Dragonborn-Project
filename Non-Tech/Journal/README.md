@@ -5,4 +5,5 @@ Welcome to Journals. Apparently Leon keeps everything in here.
 
 # 2026
 
-- [December 28](Journal_2026-12-26.md)
+- [December 27](Journal_2026-12-27.md) -
+- [December 26](Journal_2026-12-26.md) - Configuring Libvirt LAN-1 Networking.
