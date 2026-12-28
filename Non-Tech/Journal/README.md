@@ -5,5 +5,6 @@ Welcome to Journals. Apparently Leon keeps everything in here.
 
 # 2026
 
-- [December 27](Journal_2026-12-27.md) -
+- [December 28](Journal_2026-12-28.md) - Spinning up Rocky Linux 10 File Server (Part 1.)
+- [December 27](Journal_2026-12-27.md) - Configuring Basics of OPNsense
 - [December 26](Journal_2026-12-26.md) - Configuring Libvirt LAN-1 Networking.

@@ -4,6 +4,7 @@
 
 # Device
 
-| Abbreviation | Meaning |
-| ------------ | ------- |
-| `rtr`        | Router  |
+| Abbreviation | Meaning     |
+| ------------ | ----------- |
+| `rtr`        | Router      |
+| `filesrv`    | File Server |
