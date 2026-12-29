@@ -18,7 +18,7 @@ You figured out you need the money, so you signed up. Congratulations, you're pa
 
 Your mission? Surviving system administration and holding your inner wrath. (yeah, you're half demon who just so happen to be a direct descendant of King of Wrath.)
 
-*If you want to see how things unfold, check: [Leonardus' Journal](/Non-Tech/Journal) folder.*
+*If you want to see how things unfold, check: [Leonardus' Journal](/Non-Tech/Journal) folder. It went to depth in my own perspecitve as Leonardus, one of my many characters/names I use for Roleplaying Purposes.*
 
 # Stacks
 
